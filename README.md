@@ -30,7 +30,7 @@ Get the installer for your Mac from the **Network Monitor 1.0.4 for macOS** rele
 Notes:
 
 - macOS 13 Ventura or later. The app is installed in Applications.
-- The installer isn't notarised by Apple yet, so macOS may refuse to open it at first. Control-click the .pkg and choose **Open**, or allow it in System Settings → Privacy & Security.
+- The installer isn't notarised by Apple yet, so macOS blocks it the first time. After that first attempt, open System Settings → Privacy & Security, scroll down, click **Open Anyway** next to the message about the .pkg, and confirm with your password or Touch ID. (On macOS 13 and 14, Control-click the .pkg and choosing **Open** also works.)
 - On first start, allow **Network Monitor** in System Settings → General → Login Items. Its small helper lets the app capture without an administrator password and name the program behind each connection; Settings → General can remove it again. Saved `.pcap` / `.pcapng` files open without it.
 - This is the first macOS build. It was tested on an Apple Silicon Mac; the Intel build hasn't been tried on an Intel Mac yet.
 
