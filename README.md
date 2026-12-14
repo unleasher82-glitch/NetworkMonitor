@@ -129,7 +129,7 @@ Network Monitor running on sample traffic.
 
 ## Licence
 
-MIT, see [LICENSE](LICENSE).
+All rights reserved. This is proprietary software; see [LICENSE](LICENSE). No permission is granted to copy, modify, redistribute, or reverse-engineer it.
 
 ## Third-party components
 

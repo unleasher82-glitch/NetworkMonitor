@@ -1,9 +1,9 @@
 Network Monitor — third-party notices
 =====================================
 
-Network Monitor itself is licensed under the MIT License, Copyright (c) 2026
-Mohammad Ali (see LICENSE.txt). It includes or depends on the following
-components, each under its own licence.
+Network Monitor itself is proprietary software, Copyright (c) 2026 Mohammad
+Ali, all rights reserved (see LICENSE.txt). It includes or depends on the
+following components, each under its own licence.
 
 SharpPcap — MIT License
   https://github.com/dotpcap/sharppcap
